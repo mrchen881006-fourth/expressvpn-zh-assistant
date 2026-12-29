@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "encoding": "utf-16-le",
+  "original": "Suomeksi",
+  "translation": "简体中文（中国）",
+  "utf16_code_units": 8,
+  "expected_occurrences": 1,
+  "note": "Equal-length in-place replacement of the Finnish language label. The installer patches only the user's locally installed, legally licensed copy and keeps a pristine baseline for rollback."
+}

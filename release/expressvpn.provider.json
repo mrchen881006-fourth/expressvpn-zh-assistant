@@ -1,0 +1,18 @@
+{
+  "schema": "smart-network.provider/1",
+  "type": "command",
+  "name": "ExpressVPN",
+  "command": "C:\\Program Files\\ExpressVPN\\expressvpnctl.exe",
+  "commands": {
+    "status": ["get", "connectionstate"],
+    "connect": ["connect"],
+    "disconnect": ["disconnect"],
+    "ip": ["get", "vpnip"]
+  },
+  "states": {
+    "connected": ["Connected"],
+    "disconnected": ["Disconnected"],
+    "connecting": ["Connecting", "Reconnecting"],
+    "disconnecting": ["Disconnecting", "DisconnectingToReconnect"]
+  }
+}

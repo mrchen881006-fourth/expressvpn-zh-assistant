@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "description": "Verified domestic application process names that bypass the ExpressVPN tunnel when Split Tunnel is enabled. Basenames are used because ExpressVPN's Windows CLI does not accept drive-letter absolute paths reliably.",
+  "apps": [
+    "Weixin.exe",
+    "WeChat.exe",
+    "WeChatAppEx.exe",
+    "WXWork.exe",
+    "DingtalkLauncher.exe",
+    "DingTalk.exe",
+    "DingtalkScheme.exe",
+    "douyin.exe",
+    "Doubao.exe",
+    "QQScLauncher.exe",
+    "QQ.exe",
+    "wps.exe",
+    "wpscloudsvr.exe",
+    "360se.exe"
+  ],
+  "verified_example": "A temporary curl.exe bypass rule was validated during development: bypassed curl reached the local egress IP while unlisted PowerShell traffic exited through ExpressVPN. The temporary rule was removed afterward."
+}

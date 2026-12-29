@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "product": "ExpressVPN 14.4 Windows Simplified Chinese adapter",
+  "verified_version": "14.4.0+17595",
+  "supported_version_range": "14.4.x (only 14.4.0+17595 tested)",
+  "platform": "Windows 10/11 x64",
+  "generated_at": "2026-12-29",
+  "counts": {
+    "ts_contexts": 220,
+    "messages_total": 1554,
+    "nonempty_translations": 1553,
+    "unique_translatable_keys": 1551,
+    "qm_messages": 1552,
+    "qm_nonempty_translations": 1551,
+    "place_names": 377,
+    "bypass_apps": 14
+  },
+  "notes": [
+    "TS has 1,554 messages: 1,553 with Chinese text, 2 duplicate (context, source) key pairs in TimeProtectedCard, and one empty metadata entry. Qt's lrelease emits 1,552 QM messages: 1,551 non-empty translations plus one empty entry.",
+    "The minimal public translations.rcc contains only our Chinese catalog under the fi and zh_CN aliases; it contains no original ExpressVPN language files.",
+    "Only expressvpn-client.exe is patched at install time, in place, by replacing the 8 UTF-16 code units 'Suomeksi' with '简体中文（中国）'. No client binary is distributed here.",
+    "Region names are merged into the installed data.json at install time and loaded by restarting ExpressVpnService."
+  ],
+  "files": {
+    "client.zh_CN.ts": {
+      "sha256": "0e0782143f295adc12995bafb2190e5d3665d569ef9c4b74b35774e68052cfef",
+      "size": 244842
+    },
+    "client.zh_CN.qm": {
+      "sha256": "db3cd5898de33bda804ab0462ac2d497b5e4ab26140240b07970eb7566261fee",
+      "size": 154942
+    },
+    "translations.rcc": {
+      "sha256": "b215fd30aa003dfa50700c0664f664029a4bd412d893e81695c41e3caefccb35",
+      "size": 155154
+    },
+    "place_names_zh.json": {
+      "sha256": "bfd413f94a895d0eff31ce4e38bd989bdd314b85977b33aba456c8a4111abb23",
+      "size": 15230
+    },
+    "label_patch.json": {
+      "sha256": "80b6136fa3b9bd499785327e2007e9068e239a5166e75fdc1c52849153e2f043",
+      "size": 371
+    },
+    "bypass_apps.json": {
+      "sha256": "e2c3c0e0fc8d40de28b57900fed743be0c7283ade14fce094134114e473269ca",
+      "size": 785
+    }
+  }
+}
